@@ -1,0 +1,3 @@
+Método,Clusters Ativos,Silhouette (+),Davies-Bouldin (-),Calinski-Harabasz (+),Razão Head/Tail
+BYOL + K-Means (Baseline),15,0.2202,1.2873,1053.99,7.4x
+MiniClustering (Proposto),6,0.4043,1.7249,391.58,94.8x
